@@ -1,0 +1,24 @@
+============================================================
+  ECONOMETRIA FINANCEIRA AVANÇADA
+  Autor: Luiz Tiago Wilcke
+  Tratado de Econometria Avançada — Volume II
+============================================================
+
+Tudo está em:
+  econometria_financeira/
+
+Documentação:
+  econometria_financeira/README.md
+
+Resultados (dados BR + gráficos + relatório):
+  econometria_financeira/resultados/
+
+Dados brutos B3:
+  econometria_financeira/dados/
+
+Executar:
+  pip install -r econometria_financeira/requirements.txt
+  python -m econometria_financeira.exemplos.executar_pipeline
+
+Exemplo Kalman (Cap. 1 do livro):
+  python -c "from econometria_financeira.exemplos.demo_kalman_livro import executar_exemplo_livro; executar_exemplo_livro()"

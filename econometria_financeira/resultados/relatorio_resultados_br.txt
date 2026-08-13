@@ -1,0 +1,49 @@
+======================================================================
+  RESULTADOS REESTIMADOS — MERCADO FINANCEIRO BRASILEIRO
+  Parâmetros obtidos por MLE / QMLE nos dados
+  Econometria Financeira Avançada — Luiz Tiago Wilcke
+======================================================================
+
+Período: 2020-01-03 → 2026-08-13
+Observações: 1647
+Ativos: Ambev, B3, Bradesco, Itaú, Petrobras, Vale, Ibovespa
+
+--- GARCH(1,1) univariado (MLE) ---
+  Ambev       : α=0.079  β=0.864  α+β=0.943  vol_méd_aa=27.0%
+  B3          : α=0.050  β=0.922  α+β=0.972  vol_méd_aa=38.3%
+  Bradesco    : α=0.142  β=0.748  α+β=0.891  vol_méd_aa=33.0%
+  Itaú        : α=0.074  β=0.913  α+β=0.987  vol_méd_aa=28.5%
+  Petrobras   : α=0.081  β=0.890  α+β=0.971  vol_méd_aa=36.5%
+  Vale        : α=0.081  β=0.896  α+β=0.977  vol_méd_aa=32.0%
+  Ibovespa    : α=0.082  β=0.900  α+β=0.982  vol_méd_aa=20.6%
+
+--- DCC (QMLE) ---
+  â = 0.0112
+  b̂ = 0.9734
+  persistência â+b̂ = 0.9846
+
+--- SV QML Ibovespa ---
+  μ̂ = -0.0804
+  φ̂ = 0.9900
+  σ̂_η = 0.2910
+  Vol SV-Kalman média aa: 21.48%
+  Vol PF média aa: 23.04%
+  Vol realizada 21d média aa: 19.90%
+
+--- Risco Ibovespa ---
+Completa:
+  95% VaR=2.11% ES=3.53%
+  99% VaR=3.65% ES=7.15%
+Recente (~320d):
+  95% VaR=1.60% ES=2.38%
+  99% VaR=2.57% ES=3.25%
+
+--- Última R_t (DCC estimado) ---
+           Ambev     B3  Bradesco   Itaú  Petrobras   Vale  Ibovespa
+Ambev      1.000  0.427     0.433  0.421      0.137  0.205     0.479
+B3         0.427  1.000     0.600  0.602      0.154  0.349     0.719
+Bradesco   0.433  0.600     1.000  0.785      0.239  0.320     0.713
+Itaú       0.421  0.602     0.785  1.000      0.229  0.307     0.765
+Petrobras  0.137  0.154     0.239  0.229      1.000  0.138     0.415
+Vale       0.205  0.349     0.320  0.307      0.138  1.000     0.535
+Ibovespa   0.479  0.719     0.713  0.765      0.415  0.535     1.000

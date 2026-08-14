@@ -1,0 +1,9 @@
+============================================================
+  MODELO MACRO AVANÇADO — JOHANSEN / VECM / SVAR / FATORES
+  Autor: Luiz Tiago Wilcke
+  Tratado de Econometria Avançada — Volume II (Caps. 1, 9, 24)
+============================================================
+
+Dados reais mensais: Ibovespa, S&P 500, Petróleo, Ouro, EURUSD
+Resultados em: resultados/
+Executar pipeline: ver README.md
